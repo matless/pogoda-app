@@ -1,0 +1,36 @@
+.weather-card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  min-width: 300px;
+}
+
+.weather-card h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #333;
+}
+
+.weather-info {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #444;
+}
+
+.loading {
+  font-size: 16px;
+  color: #777;
+}
+
+.city-select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
